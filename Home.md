@@ -1,2 +1,2 @@
 Welcome to the datawiz wiki!
-![NormalDash](C:\Users\arriolks01\Desktop\GitHub Portfoilo\images)
+![](file:///C:/Users/arriolks01/Desktop/GitHub%20Portfoilo/images/Normaldash.JPG)
